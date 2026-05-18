@@ -874,7 +874,7 @@ html,
 .main-canvas {
   width: 80%;
   height: 1700px;
-  margin-top: -12%;
+  margin-top: 0%;
 }
 
 .fabric-list-container {
